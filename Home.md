@@ -5,9 +5,8 @@
     
 ### （二）服务端需要汉化的地方：
     
-        1、data/config 目录，里面是xml文件，都是些精灵、物品和地图的属性描述，主要修改两个地方，<name>标签、 <creature name>标签，也就是名称和描述。 另外还有个需要修改的地方是怪物掉落物品的名称，需要配合date/langulge/zh_CN.txt 做全局替换
-        
-        2、src/games/stendhal/server/下的 maps、entity、action目录，里面是NPC的对话、任务记录和菜单命令，汉化这些需要一个一个手工打开查找，一些对话是字符串的拼接，所以汉化这些内容需要有一定编程基础。
+1. data/config 目录，里面是xml文件，都是些精灵、物品和地图的属性描述，主要修改两个地方，<name>标签、 <creature name>标签，也就是名称和描述。 另外还有个需要修改的地方是怪物掉落物品的名称，需要配合date/langulge/zh_CN.txt 做全局替换
+1. src/games/stendhal/server/下的 maps、entity、action目录，里面是NPC的对话、任务记录和菜单命令，汉化这些需要一个一个手工打开查找，一些对话是字符串的拼接，所以汉化这些内容需要有一定编程基础。
         
         
 ## 二、注意事项
