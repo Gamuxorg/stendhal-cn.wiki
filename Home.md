@@ -1,4 +1,4 @@
-#如何做汉化
+# 如何做汉化
 ## 一、需要汉化的地方主要有以下几处： 客户端，服务端。
 
     ### （一）客户端主要是UI界面的汉化，需汉化的词句都分散在代码中，这些工作基本完工。
@@ -37,7 +37,7 @@
      
           public static final List<String> GREETING_MESSAGES = Arrays.asList("hi","hello", "喂", "嗨", "你好","您好"）
           
-	       另外还有 
+	另外还有 
            
            "job", "work", "工作", "找工作"
            
